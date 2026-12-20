@@ -55,36 +55,36 @@ The global **Smart Elevator & Building IoT** market is valued at approximately *
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Ideal for building owners, facility managers, and developers seeking data sovereignty and self-hosted elevator/building IoT.*
+*Sorted by GitHub Stars_Count (descending). Ideal for building owners, facility managers, and developers seeking data sovereignty and self-hosted elevator/building IoT.*
 
-- **[Home Assistant Core](https://github.com/home-assistant/core)** [![GitHub stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
+- **[Home Assistant Core](https://github.com/home-assistant/core)** [![GitHub_Stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
   Open-source home and building automation platform with 2,500+ integrations, capable of orchestrating elevator telemetry, access control, and BMS workflows via MQTT and Modbus.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   The de facto open-source observability and time-series visualization platform—widely used to build live elevator floor-change, direction, fault, and traffic dashboards.
 
-- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
+- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
   High-performance open-source time-series database designed for high-frequency IoT sensor telemetry, elevator ride logs, and predictive maintenance metrics.
 
-- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, event-driven visual programming tool for wiring together MQTT elevator topics, edge hardware, APIs, and time-series databases.
 
-- **[ThingsBoard](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+- **[ThingsBoard](https://github.com/thingsboard/thingsboard)** [![GitHub_Stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
   Open-source IoT platform for device management, data collection, rule-engine alerting, and multi-tenant smart-building visualization via MQTT, CoAP, and HTTP.
 
-- **[Eclipse Mosquitto](https://github.com/eclipse/mosquitto)** [![GitHub stars](https://img.shields.io/github/stars/eclipse/mosquitto?style=social&color=white)](https://github.com/eclipse/mosquitto/stargazers)  
+- **[Eclipse Mosquitto](https://github.com/eclipse/mosquitto)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse/mosquitto?style=social&color=white)](https://github.com/eclipse/mosquitto/stargazers)  
   Lightweight open-source MQTT message broker ideal for low-bandwidth, real-time elevator telemetry and edge-to-cloud pub/sub messaging.
 
-- **[openHAB Core](https://github.com/openhab/openhab-core)** [![GitHub stars](https://img.shields.io/github/stars/openhab/openhab-core?style=social&color=white)](https://github.com/openhab/openhab-core/stargazers)  
+- **[openHAB Core](https://github.com/openhab/openhab-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openhab/openhab-core?style=social&color=white)](https://github.com/openhab/openhab-core/stargazers)  
   Vendor-agnostic open-source automation framework with bindings for KNX, Modbus, BACnet, and MQTT for building-wide orchestration.
 
-- **[Eclipse VOLTTRON](https://github.com/VOLTTRON/volttron)** [![GitHub stars](https://img.shields.io/github/stars/VOLTTRON/volttron?style=social&color=white)](https://github.com/VOLTTRON/volttron/stargazers)  
+- **[Eclipse VOLTTRON](https://github.com/VOLTTRON/volttron)** [![GitHub_Stars](https://img.shields.io/github/stars/VOLTTRON/volttron?style=social&color=white)](https://github.com/VOLTTRON/volttron/stargazers)  
   Distributed sensing and control software platform developed for smart buildings, HVAC, and grid-interactive building equipment integration.
 
-- **[OGEMA](https://github.com/ogema/ogema)** [![GitHub stars](https://img.shields.io/github/stars/ogema/ogema?style=social&color=white)](https://github.com/ogema/ogema/stargazers)  
+- **[OGEMA](https://github.com/ogema/ogema)** [![GitHub_Stars](https://img.shields.io/github/stars/ogema/ogema?style=social&color=white)](https://github.com/ogema/ogema/stargazers)  
   Fraunhofer-built open-source framework for edge and cloud building management featuring standardized data models, directed resource graphs, and multi-level role-based security.
 
-- **[MEETA (Multi Elevator ETA System)](https://github.com/Melihg0/IoT-Based-Multi-Elevator-ETA-System)** [![GitHub stars](https://img.shields.io/github/stars/Melihg0/IoT-Based-Multi-Elevator-ETA-System?style=social&color=white)](https://github.com/Melihg0/IoT-Based-Multi-Elevator-ETA-System/stargazers)  
+- **[MEETA (Multi Elevator ETA System)](https://github.com/Melihg0/IoT-Based-Multi-Elevator-ETA-System)** [![GitHub_Stars](https://img.shields.io/github/stars/Melihg0/IoT-Based-Multi-Elevator-ETA-System?style=social&color=white)](https://github.com/Melihg0/IoT-Based-Multi-Elevator-ETA-System/stargazers)  
   Complete open-source multi-elevator ETA prediction prototype using ESP32 hardware, MQTT (Mosquitto), Node-RED, InfluxDB, and Grafana in Docker.
 
 ---
